@@ -1,5 +1,5 @@
 <!-- ═══════════════════════════════════════════════ -->
-<!--                 HERO SECTION                  -->
+<!--                  HERO SECTION                 -->
 <!-- ═══════════════════════════════════════════════ -->
 
 <div align="center">
@@ -25,8 +25,6 @@
 </div>
 
 ---
-
-<!--                 NAVIGATION                    -->
 
 <div align="center">
 
@@ -164,13 +162,27 @@ Currently exploring:
 
 <img width="75%" src="https://github-readme-streak-stats.herokuapp.com/?user=aayan-mozammil&theme=tokyonight&hide_border=true" alt="Contribution streak"/>
 
-### 📅 Contribution Activity
+</div>
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=aayan-mozammil&theme=tokyo-night&hide_border=true&area=true&custom_title=My%20Contribution%20Journey" alt="Contribution graph"/>
+---
 
-### 🏆 GitHub Achievements
+## 🐍 Contribution Journey
 
-<img width="100%" src="https://github-profile-trophy.vercel.app/?username=aayan-mozammil&theme=algolia&no-frame=true&no-bg=true&margin-w=5&row=2&column=4" alt="GitHub trophies"/>
+<div align="center">
+
+### WATCH MY CONTRIBUTIONS COME ALIVE
+
+<img src="https://raw.githubusercontent.com/aayan-mozammil/aayan-mozammil/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Animated GitHub contribution snake"/>
+
+<p>
+  <img src="https://img.shields.io/badge/KEEP-COMMITTING-0EA5E9?style=for-the-badge&logo=github" alt="Keep committing"/>
+  <img src="https://img.shields.io/badge/KEEP-BUILDING-2563EB?style=for-the-badge&logo=github" alt="Keep building"/>
+  <img src="https://img.shields.io/badge/KEEP-GROWING-7C3AED?style=for-the-badge&logo=github" alt="Keep growing"/>
+</p>
+
+### 📊 Contribution Activity Graph
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=aayan-mozammil&bg_color=0d1117&color=38bdf8&line=2563eb&point=ffffff&area_color=1d4ed8&area=true&hide_border=true&custom_title=My%20Contribution%20Journey" width="100%" alt="Contribution activity graph"/>
 
 </div>
 
